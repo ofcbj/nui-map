@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="description" content="東京でぬいぐるみが買えるお店を地図で探せるアプリ" />
     <meta name="theme-color" content="#e8578c" />
+    <!-- Google Maps API キーのウェブサイト制限はページの URL で照合されるため、
+         Places API への通信にもページの URL を送る(既定の strict-origin-when-cross-origin だとドメインしか送られない) -->
+    <meta name="referrer" content="no-referrer-when-downgrade" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />

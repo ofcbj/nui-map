@@ -45,7 +45,7 @@ export function PlacePhotos({ placeId }: { placeId: string }) {
       <div className="photos-strip">
         {data.photos.map((p, i) => (
           <button key={p.thumb} className="photo" onClick={() => setOpen(i)}>
-            <img src={p.thumb} alt="" loading="lazy" referrerPolicy="origin" />
+            <img src={p.thumb} alt="" loading="lazy" />
             {p.authors[0] && <span className="by">{p.authors[0].name}</span>}
           </button>
         ))}
@@ -78,7 +78,7 @@ export function PlacePhotos({ placeId }: { placeId: string }) {
             setOpen((i) => (dx < 0 ? (i! + 1) % n : (i! - 1 + n) % n));
           }}
         >
-          <img src={current.full} alt="" referrerPolicy="origin" onClick={(e) => e.stopPropagation()} />
+          <img src={current.full} alt="" onClick={(e) => e.stopPropagation()} />
           <div className="lightbox-bar" onClick={(e) => e.stopPropagation()}>
             <span>
               {open! + 1} / {data.photos.length} · 撮影：{' '}
