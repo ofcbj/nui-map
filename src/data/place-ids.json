@@ -1,0 +1,250 @@
+{
+  "animate-akihabara": {
+    "place_id": "ChIJAVf7lh2MGGARJylRnQ_3dpI",
+    "match": "auto"
+  },
+  "animate-ikebukuro": {
+    "place_id": "ChIJi0VhQ2-NGGARGsbajebyPVA",
+    "match": "auto"
+  },
+  "bandai-namco-cross-store-tokyo": {
+    "place_id": "ChIJj1N12LGNGGARGJ2BzuC9HI4",
+    "match": "auto"
+  },
+  "capcom-store-ikebukuro": {
+    "place_id": "ChIJyzhrJwCNGGARDc68yYOuakU",
+    "match": "auto"
+  },
+  "capcom-store-tokyo": {
+    "place_id": "ChIJt_x0kJONGGAR_dV1qzZpRTU",
+    "match": "auto"
+  },
+  "chiikawaland-ikebukuro-parco": {
+    "place_id": "ChIJ768INACNGGARX6707GiXt-s",
+    "match": "auto"
+  },
+  "chiikawaland-solamachi": {
+    "place_id": "ChIJd-3nT8iPGGARpKS8ye7VhEE",
+    "match": "auto"
+  },
+  "dear-bear-meguro": {
+    "place_id": "ChIJwwpYdxyLGGARixF0Cu_GisU",
+    "match": "auto"
+  },
+  "disney-flagship-tokyo": {
+    "place_id": "ChIJTc0dqUyNGGARso5h8HwZkBY",
+    "match": "auto"
+  },
+  "disney-store-futakotamagawa": {
+    "place_id": "ChIJbVxkpxH1GGARmNpbAIZ3Gf4",
+    "match": "auto"
+  },
+  "disney-store-ikebukuro": {
+    "place_id": "ChIJCUPxU26NGGARmQ_W4QMUlHU",
+    "match": "auto"
+  },
+  "disney-store-lalaport-tachikawa-tachihi": {
+    "place_id": "ChIJFUQejc_hGGARXflq_CE9H20",
+    "match": "auto"
+  },
+  "disney-store-machida-modi": {
+    "place_id": "ChIJo6x0T0v5GGARe3-OLqVZnuo",
+    "match": "auto"
+  },
+  "disney-store-odaiba": {
+    "place_id": "ChIJL8dbO_aJGGARYv0QwPUGrqs",
+    "match": "auto"
+  },
+  "disney-store-shibuya-koendori": {
+    "place_id": "ChIJM-RPaKiMGGAR6kZt4-ovSew",
+    "match": "auto"
+  },
+  "disney-store-shinjuku-takashimaya": {
+    "place_id": "ChIJ-3eAc8WMGGARtbUg1m-c7Qw",
+    "match": "auto"
+  },
+  "disney-store-solamachi": {
+    "place_id": "ChIJ9Tat8daOGGARydBIzU1-_RQ",
+    "match": "auto"
+  },
+  "donguri-divercity": {
+    "place_id": "ChIJb8zxaVOJGGARTUht7fHfkpY",
+    "match": "auto"
+  },
+  "donguri-ikebukuro": {
+    "place_id": "ChIJt6hkVm6NGGARO_1LTPQ6lZ0",
+    "match": "auto"
+  },
+  "donguri-solamachi": {
+    "place_id": "ChIJA73_QdaOGGARbeUkWZMv210",
+    "match": "auto"
+  },
+  "donguri-tachikawa": {
+    "place_id": "ChIJJ0EaVhLhGGARDK_cG7thjoU",
+    "match": "auto"
+  },
+  "etoffe2nd-jingumae": {
+    "place_id": "ChIJqQKPdACNGGARVUDSNL2Y1q8",
+    "match": "auto"
+  },
+  "hakuhinkan-toy-park-ginza": {
+    "place_id": "ChIJ3YrfXuiLGGARBY7VHh2WK9g",
+    "match": "auto"
+  },
+  "hello-kitty-japan-divercity": {
+    "place_id": "ChIJHYrb2_mJGGAR0_kvOgJxFlQ",
+    "match": "auto"
+  },
+  "kiddyland-futakotamagawa": {
+    "place_id": "ChIJh8QC3z_0GGARBLoOadUyxrk",
+    "match": "auto"
+  },
+  "kiddyland-harajuku": {
+    "place_id": "ChIJu1uP9aOMGGARiZH5QxSqDm0",
+    "match": "auto"
+  },
+  "kiddyland-hikarigaoka": {
+    "place_id": "ChIJ3_lCaRXsGGARgPABuAxIjnc",
+    "match": "auto"
+  },
+  "kiddyland-ikebukuro-sunshine": {
+    "place_id": "ChIJE5OTVG6NGGARm8wDgI3H0ak",
+    "match": "auto"
+  },
+  "kiddyland-kichijoji": {
+    "place_id": "ChIJVQEyK0buGGARO0QqbR_n920",
+    "match": "auto"
+  },
+  "kiddyland-omokado": {
+    "place_id": "ChIJ9QLbYQCNGGARfeHFXRqqcDU",
+    "match": "auto"
+  },
+  "kiddyland-shinjuku": {
+    "place_id": "ChIJ2YhHaACNGGARCoFxF7YqstA",
+    "match": "auto"
+  },
+  "kirby-cafe-the-store-tokyo": {
+    "place_id": "ChIJz8uPlV2PGGARzJ_BUf5m7hI",
+    "match": "auto"
+  },
+  "line-friends-square-shibuya": {
+    "place_id": "ChIJwdltTQCNGGARmgIwzxpZfmU",
+    "match": "auto"
+  },
+  "mofusand-tokyo-harajuku": {
+    "place_id": "ChIJv9xcXACNGGARwbiFFApQp-g",
+    "match": "auto"
+  },
+  "moomin-shop-casual-edition-atre-ueno": {
+    "place_id": "ChIJ25dV1KCPGGARfqcBbLahmZI",
+    "match": "auto"
+  },
+  "moomin-shop-ginza": {
+    "place_id": "ChIJ00EgDKeLGGARH-tZWtZjD0w",
+    "match": "auto"
+  },
+  "nintendo-tokyo": {
+    "place_id": "ChIJ7Su1FK6NGGARAr7UK5NjmMo",
+    "match": "auto"
+  },
+  "pokemon-center-mega-tokyo": {
+    "place_id": "ChIJJWdNBG-NGGARVcT12Z5mXFw",
+    "match": "auto"
+  },
+  "pokemon-center-shibuya": {
+    "place_id": "ChIJ313pNISNGGARmnrx-nT6xR4",
+    "match": "auto"
+  },
+  "pokemon-center-skytree-town": {
+    "place_id": "ChIJt6u9QtaOGGARHbxorE1IKXw",
+    "match": "auto"
+  },
+  "pokemon-center-tokyo-dx": {
+    "place_id": "ChIJCVAO3leJGGARvCoZ_hJkye4",
+    "match": "auto"
+  },
+  "puppet-sunsun-store-shibuya": {
+    "place_id": "ChIJq6iwSQCLGGARAcTg2xvv_vg",
+    "match": "auto"
+  },
+  "sanrio-asakusa": {
+    "place_id": "ChIJ0zfByHGPGGARHC7LMPjhGX0",
+    "match": "auto"
+  },
+  "sanrio-harajuku": {
+    "place_id": "ChIJLQ1ULwCNGGARTUUXDujK3CQ",
+    "match": "auto"
+  },
+  "sanrio-house-shibuya-parco": {
+    "place_id": "ChIJWwudBACNGGARyY_ro9ELsq0",
+    "match": "auto"
+  },
+  "sanrio-ikebukuro": {
+    "place_id": "ChIJVVUZgmiNGGARB8P-OhUR0Fg",
+    "match": "auto"
+  },
+  "sanrio-lumine-tachikawa": {
+    "place_id": "ChIJ5c8RfJrhGGARHf5aPSBp2io",
+    "match": "auto"
+  },
+  "sanrio-minamimachida-grandberry-park": {
+    "place_id": "ChIJ8zEb5sj5GGARs0rn-_chPZo",
+    "match": "auto"
+  },
+  "sanrio-nishiginza": {
+    "place_id": "ChIJ_5drmeWLGGARyPHkvLrisxE",
+    "match": "auto"
+  },
+  "sanrio-now-lumine-est-shinjuku": {
+    "place_id": "ChIJoQUCrNCMGGAR3ZHrbeuKR1g",
+    "match": "auto"
+  },
+  "sanrio-odakyu-machida": {
+    "place_id": "ChIJOeHrFLP-GGARdUGSgekojHg",
+    "match": "auto"
+  },
+  "sanrio-shibuya-magnet": {
+    "place_id": "ChIJwQWYmKiMGGARypo3Nhnhcak",
+    "match": "auto"
+  },
+  "sanrio-shibuya109": {
+    "place_id": "ChIJw6WnzamMGGARHd8VXa9vkLI",
+    "match": "auto"
+  },
+  "sanrio-shinjuku": {
+    "place_id": "ChIJ3TpU5r-NGGARjpIGatMLblE",
+    "match": "auto"
+  },
+  "sanrio-tokyo-solamachi": {
+    "place_id": "ChIJUyPJQtaOGGAR5y6J0ZhFTpg",
+    "match": "auto"
+  },
+  "sanrio-ueno": {
+    "place_id": "ChIJNd7XKTmPGGARMbPzUGy89yo",
+    "match": "auto"
+  },
+  "sanrio-vivitix-sunshine-alpa": {
+    "place_id": "ChIJWeCU_26NGGARTfPN6X8NUmo",
+    "match": "auto"
+  },
+  "solamachi-3f-kiddyland-character-shops": {
+    "place_id": "ChIJeRyWDNSPGGAR0gvcbgdNRT4",
+    "match": "auto"
+  },
+  "steiff-shibuya": {
+    "place_id": "ChIJw8zQofSLGGAR5G0tEdK4ehE",
+    "match": "auto"
+  },
+  "tokyo-character-street": {
+    "place_id": "ChIJGeYlX_mLGGARx_4HVNDXOxA",
+    "match": "auto"
+  },
+  "yamashiroya-ueno": {
+    "place_id": "ChIJP9deX56OGGAR8cyyp62_EJc",
+    "match": "auto"
+  },
+  "yodobashi-akiba": {
+    "place_id": "ChIJGU_M2aeOGGARdnOLcMYXuXs",
+    "match": "auto"
+  }
+}

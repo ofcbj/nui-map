@@ -1,0 +1,429 @@
+[
+  {
+    "id": "pokemon-center-online",
+    "store_name": "ポケモンセンターオンライン",
+    "operator": "株式会社ポケモン",
+    "top_url": "https://www.pokemoncenter-online.com/",
+    "plush_url": "https://www.pokemoncenter-online.com/plush-toys/plush/",
+    "plush_url_type": "category",
+    "keywords": [
+      "ポケモン",
+      "ポケモン全般"
+    ],
+    "verified": false,
+    "status": "active",
+    "notes": "자동 수집 시 대기열(Queue-it, wr.pokemoncenter-online.com)로 리다이렉트되어 직접 확인 불가. 검색 결과에서 'ぬいぐるみ・マスコットのグッズ一覧' 페이지로 확인. 회원가입 필요, 인기 상품은 추첨 판매.",
+    "sources": [
+      "https://www.pokemoncenter-online.com/plush-toys/plush/?prefn1=ecCategoryTier1&prefv1=1&prefn2=refCd&prefv2=P_PIKACHU&inStock=1",
+      "https://www.pokemoncenter-online.com/plush-toys/"
+    ]
+  },
+  {
+    "id": "sanrio-online-shop",
+    "store_name": "サンリオオンラインショップ本店",
+    "operator": "株式会社サンリオ",
+    "top_url": "https://shop.sanrio.co.jp/",
+    "plush_url": "https://shop.sanrio.co.jp/item?category_id=17",
+    "plush_url_type": "category",
+    "keywords": [
+      "サンリオ",
+      "サンリオキャラクター全般",
+      "ハローキティ",
+      "マイメロディ",
+      "クロミ",
+      "シナモロール",
+      "ポムポムプリン",
+      "ポチャッコ",
+      "ハンギョドン"
+    ],
+    "verified": false,
+    "status": "active",
+    "notes": "일본 외 접속 제한 안내 페이지가 떠서 직접 확인 불가. 검색 결과 타이틀 'ぬいぐるみ・マスコット｜サンリオオンラインショップ本店'로 카테고리 확인. 해외 IP 접속 제한 있음.",
+    "sources": [
+      "https://shop.sanrio.co.jp/item?area=top_cnp_category_04&category_id=17&page=2&per_page=120",
+      "https://shop.sanrio.co.jp/item/tag?tags=%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E3%82%BA%2C%E3%81%AC%E3%81%84%E3%81%90%E3%82%8B%E3%81%BF"
+    ]
+  },
+  {
+    "id": "chiikawa-market",
+    "store_name": "ちいかわマーケット",
+    "operator": "Gray Parka Service（サイトフッター表記）",
+    "top_url": "https://chiikawamarket.jp/",
+    "plush_url": "https://chiikawamarket.jp/collections/nuigurumi-mascot",
+    "plush_url_type": "category",
+    "keywords": [
+      "ちいかわ",
+      "ハチワレ",
+      "うさぎ",
+      "モモンガ",
+      "くりまんじゅう",
+      "ラッコ"
+    ],
+    "verified": false,
+    "status": "active",
+    "notes": "톱 페이지에서 'ぬいぐるみ・マスコット' 컬렉션 링크 확인, 컬렉션 페이지는 HTTP 429로 직접 로드 불가(검색 색인으로 확인). 'うさぎ'는 ちいかわ 캐릭터 우사기로 매핑. 캐릭터별 컬렉션 있음(/collections/hachiware 등). 예약 상품은 다른 상품과 동시 주문 불가.",
+    "sources": [
+      "https://chiikawamarket.jp/",
+      "https://chiikawamarket.jp/collections/nuigurumi-mascot?page=5"
+    ]
+  },
+  {
+    "id": "disney-store-jp",
+    "store_name": "ディズニーストア.jp",
+    "operator": "ウォルト・ディズニー・ジャパン株式会社",
+    "top_url": "https://store.disney.co.jp/",
+    "plush_url": "https://store.disney.co.jp/plush-toys/plush/",
+    "plush_url_type": "category",
+    "keywords": [
+      "ディズニー",
+      "ディズニー全般",
+      "ミッキー&フレンズ",
+      "くまのプーさん",
+      "ピクサー",
+      "マーベル",
+      "スター・ウォーズ"
+    ],
+    "verified": false,
+    "status": "active",
+    "notes": "HTTP 403으로 직접 로드 불가. 검색 결과에서 사이즈/시리즈/캐릭터 필터가 있는 ぬいぐるみ 카테고리로 확인. 캐릭터 필터(prefn1=characters)로 좁힐 수 있음. 특집 페이지: /special/disney-plush.html",
+    "sources": [
+      "https://store.disney.co.jp/plush-toys/plush/plush-all/?prefn1=characters&prefv1=%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89%E3%83%80%E3%83%83%E3%82%AF",
+      "https://store.disney.co.jp/special/disney-plush.html"
+    ]
+  },
+  {
+    "id": "donguri-soranoue",
+    "store_name": "どんぐり共和国そらのうえ店",
+    "operator": "ベネリック株式会社",
+    "top_url": "https://www.donguri-sora.com/",
+    "plush_url": "https://www.donguri-sora.com/category/PLUSHDOLL/",
+    "plush_url_type": "category",
+    "keywords": [
+      "ジブリ",
+      "スタジオジブリ作品",
+      "トトロ",
+      "まっくろくろすけ",
+      "ネコバス",
+      "カオナシ",
+      "ジジ"
+    ],
+    "verified": true,
+    "status": "active",
+    "notes": "ぬいぐるみ 카테고리 약 201개 상품 확인(トトロ, カルシファー 등). 구매 시 회원가입 필요. 오프라인 どんぐり共和国 매장과 포인트 공통.",
+    "sources": [
+      "https://www.donguri-sora.com/category/PLUSHDOLL/",
+      "https://www.donguri-sora.com/ext/about.html"
+    ]
+  },
+  {
+    "id": "san-x-net-shop",
+    "store_name": "サンエックスネットショップ",
+    "operator": "サンエックス株式会社",
+    "top_url": "https://shop.san-x.co.jp/",
+    "plush_url": "https://shop.san-x.co.jp/jp/product_list/list?subCategoryId=2",
+    "plush_url_type": "category",
+    "keywords": [
+      "リラックマ",
+      "コリラックマ",
+      "キイロイトリ",
+      "すみっコぐらし"
+    ],
+    "verified": false,
+    "status": "active",
+    "notes": "JS 렌더링이라 페치 시 빈 페이지. 검색 색인상 subCategoryId=2가 ぬいぐるみ・マスコット 중심 목록(약 700건)으로 보이나 정확한 범위 미확인. 구 URL(/product/list?code_itm=00010-00011)은 404.",
+    "sources": [
+      "https://shop.san-x.co.jp/jp/product_list/list?subCategoryId=2",
+      "https://shop.san-x.co.jp/limit/sumikko_standardToy"
+    ]
+  },
+  {
+    "id": "my-nintendo-store",
+    "store_name": "My Nintendo Store（Nintendo Store）",
+    "operator": "任天堂株式会社",
+    "top_url": "https://store-jp.nintendo.com/",
+    "plush_url": "https://store-jp.nintendo.com/search?q=%E3%81%AC%E3%81%84%E3%81%90%E3%82%8B%E3%81%BF",
+    "plush_url_type": "search",
+    "keywords": [
+      "スーパーマリオ",
+      "ゼルダの伝説",
+      "スプラトゥーン",
+      "どうぶつの森",
+      "ピクミン",
+      "星のカービィ",
+      "ワドルディ"
+    ],
+    "verified": false,
+    "status": "active",
+    "notes": "ぬいぐるみ 전용 카테고리 없음(굿즈는 general-good 등에 분산). 검색 페이지 타이틀 'ぬいぐるみ | Nintendo Store'는 확인했으나 상품 그리드가 JS 렌더링이라 미확인. ALL STAR COLLECTION 봉제인형 다수. 구매에 닌텐도 어카운트 필요.",
+    "sources": [
+      "https://store-jp.nintendo.com/feature/feature_sanei_anm/",
+      "https://store-jp.nintendo.com/list/goods/general-good/NSJ_8_ALAFN.html",
+      "https://store-jp.nintendo.com/list/goods/general-good/NSJ_8_ALAED.html"
+    ]
+  },
+  {
+    "id": "kirby-cafe-online-store",
+    "store_name": "カービィカフェ 公式オンラインストア（期間限定）",
+    "operator": "ベネリック株式会社",
+    "top_url": "https://kirbycafe-popup.com/",
+    "plush_url": "https://kirbycafe-popup.com/ic/stuffedtoy",
+    "plush_url_type": "category",
+    "keywords": [
+      "星のカービィ",
+      "ワドルディ"
+    ],
+    "verified": false,
+    "status": "active",
+    "notes": "'ぬいぐるみ・マスコット' 카테고리 제목은 확인했으나 상품 목록은 JS 로딩이라 미확인. 기간 한정 스토어로 판매 기간 명시 없음. 카페 한정 봉제인형 판매.",
+    "sources": [
+      "https://kirbycafe-popup.com/",
+      "https://kirbycafe-popup.com/i/29546"
+    ]
+  },
+  {
+    "id": "okaimono-snoopy",
+    "store_name": "おかいものSNOOPY",
+    "operator": "未確認（PEANUTS公式通販）",
+    "top_url": "https://okaimono-snoopy.jp/",
+    "plush_url": "https://okaimono-snoopy.jp/collections/toy-toy",
+    "plush_url_type": "category",
+    "keywords": [
+      "スヌーピー",
+      "スヌーピー(PEANUTS)"
+    ],
+    "verified": false,
+    "status": "active",
+    "notes": "톱 페이지에서 'ぬいぐるみ・マスコット' 컬렉션 링크 확인, 컬렉션 페이지는 HTTP 429로 직접 로드 불가. スヌーピータウンショップ 통판 종료 후 온라인 판매는 이곳으로 안내됨. 운영사 미확인.",
+    "sources": [
+      "https://okaimono-snoopy.jp/",
+      "https://town.snoopy.co.jp/item/original/sakura2026.html"
+    ]
+  },
+  {
+    "id": "snoopy-town-shop",
+    "store_name": "スヌーピータウンショップ",
+    "operator": "未確認",
+    "top_url": "https://town.snoopy.co.jp/",
+    "plush_url": null,
+    "plush_url_type": "top_only",
+    "keywords": [
+      "スヌーピー",
+      "スヌーピー(PEANUTS)"
+    ],
+    "verified": false,
+    "status": "ended",
+    "notes": "2026년 11월 30일부로 객주(取り寄せ)·取り置き·통판 서비스 종료(공식 상품 페이지 공지). 오프라인 매장은 영업. 온라인 구매는 おかいものSNOOPY로 안내.",
+    "sources": [
+      "https://town.snoopy.co.jp/item/original/sakura2026.html",
+      "https://town.snoopy.co.jp/item/original/sapporo_meisan.html"
+    ]
+  },
+  {
+    "id": "miffy-style-online",
+    "store_name": "miffy style online（ミッフィースタイル Yahoo!ショッピング店）",
+    "operator": "株式会社キデイランド",
+    "top_url": "https://store.shopping.yahoo.co.jp/miffystyle-online/",
+    "plush_url": "https://store.shopping.yahoo.co.jp/miffystyle-online/search.html?p=%E3%81%AC%E3%81%84%E3%81%90%E3%82%8B%E3%81%BF",
+    "plush_url_type": "search",
+    "keywords": [
+      "ミッフィー"
+    ],
+    "verified": true,
+    "status": "active",
+    "notes": "Yahoo!쇼핑 입점 공식 숍. 'ぬいぐるみ' 검색 결과 20건(ミッフィースタイル限定 마스코트 등) 확인. ぬいぐるみ 카테고리는 존재하나 고정 URL 미확인.",
+    "sources": [
+      "https://www.kiddyland.co.jp/miffy_style/miffy_style_online/",
+      "https://www.dickbruna.jp/news/202102/8611.html"
+    ]
+  },
+  {
+    "id": "moomin-shop",
+    "store_name": "MOOMIN SHOP（ムーミン公式オンラインショップ）",
+    "operator": "株式会社ライツ・アンド・ブランズ（2022年報道時点）",
+    "top_url": "https://shop.moomin.co.jp/",
+    "plush_url": "https://shop.moomin.co.jp/collections/nuigurumi",
+    "plush_url_type": "category",
+    "keywords": [
+      "ムーミン",
+      "スナフキン",
+      "ニョロニョロ",
+      "リトルミイ"
+    ],
+    "verified": false,
+    "status": "active",
+    "notes": "HTTP 429로 직접 로드 불가. 검색 색인에서 /collections/nuigurumi(stuffed toy) 확인. 캐릭터별 ぬいぐるみ 컬렉션(snufkin-nui 등)과 '/collections/cushion-bignui'(쿠션·대형 인형)도 있음. 운영사는 2022년 보도 기준.",
+    "sources": [
+      "https://shop.moomin.co.jp/en/collections/nuigurumi",
+      "https://shop.moomin.co.jp/collections/%E3%81%AC%E3%81%84%E3%81%90%E3%82%8B%E3%81%BF-2",
+      "https://www.fashionsnap.com/article/2022-03-01/moomin-shop/"
+    ]
+  },
+  {
+    "id": "steiff-japan",
+    "store_name": "シュタイフ日本公式サイト オンラインショップ",
+    "operator": "未確認（シュタイフ日本公式）",
+    "top_url": "https://www.steiff.co.jp/",
+    "plush_url": "https://www.steiff.co.jp/SHOP/234726/list.html",
+    "plush_url_type": "category",
+    "keywords": [
+      "シュタイフ",
+      "テディベア"
+    ],
+    "verified": true,
+    "status": "active",
+    "notes": "ぬいぐるみ 카테고리 234건 확인(テディベア, ハローキティ 콜라보 등). 테디베어 전용 하위 카테고리는 미발견. 운영 법인 미확인.",
+    "sources": [
+      "https://www.steiff.co.jp/SHOP/234726/list.html",
+      "https://www.steiff.co.jp/japan_limited/"
+    ]
+  },
+  {
+    "id": "mofusand-mofumofu-market",
+    "store_name": "mofusandもふもふマーケット",
+    "operator": "Gray Parka Service（サイトフッター表記）",
+    "top_url": "https://mofusand-mofumofu-market.jp/",
+    "plush_url": "https://mofusand-mofumofu-market.jp/collections/nuigurumi",
+    "plush_url_type": "category",
+    "keywords": [
+      "mofusand",
+      "サメにゃん"
+    ],
+    "verified": false,
+    "status": "active",
+    "notes": "톱 페이지에서 ぬいぐるみ 컬렉션 링크 확인, 컬렉션 페이지는 HTTP 429로 직접 로드 불가(검색 색인으로 확인). サメにゃん 전용 컬렉션: /collections/samenyan. 품절 많음.",
+    "sources": [
+      "https://mofusand-mofumofu-market.jp/",
+      "https://mofusand-mofumofu-market.jp/collections/nuigurumi?page=3",
+      "https://mofusand-info.jp/"
+    ]
+  },
+  {
+    "id": "koupenchan-hanamaru-store",
+    "store_name": "コウペンちゃん はなまるストア",
+    "operator": "Gray Parka Service（サイトフッター表記）",
+    "top_url": "https://www.koupenchan-store.jp/",
+    "plush_url": "https://www.koupenchan-store.jp/collections/nuigurumi-mascot",
+    "plush_url_type": "category",
+    "keywords": [
+      "こうぺんちゃん"
+    ],
+    "verified": false,
+    "status": "active",
+    "notes": "컬렉션 목록 페이지에서 'ぬいぐるみ・マスコット' 링크 확인, 해당 페이지 자체는 직접 로드 미확인(검색 색인 약 308건). 공식 표기는 'コウペンちゃん'.",
+    "sources": [
+      "https://www.koupenchan-store.jp/collections",
+      "https://www.koupenchan-store.jp/collections/nuigurumi-mascot?page=2"
+    ]
+  },
+  {
+    "id": "shinchan-action-department-online",
+    "store_name": "クレヨンしんちゃん公式オンラインショップ〜アクションデパートオンライン〜",
+    "operator": "株式会社スモール・プラネット",
+    "top_url": "https://shinchan-online.jp/",
+    "plush_url": "https://shinchan-online.jp/collections/3",
+    "plush_url_type": "category",
+    "keywords": [
+      "クレヨンしんちゃん"
+    ],
+    "verified": false,
+    "status": "active",
+    "notes": "톱 페이지에서 'ぬいぐるみ・マスコット' 카테고리 링크 확인, 해당 페이지는 HTTP 429로 직접 로드 불가(검색 색인 약 16건). 판권 双葉社. 双葉社 온라인스토어·シネマパレード도 공식 굿즈 판매.",
+    "sources": [
+      "https://shinchan-online.jp/",
+      "https://shinchan-online.jp/pages/operating",
+      "https://www.shinchan-app.jp/goods/"
+    ]
+  },
+  {
+    "id": "precure-pretty-store-online",
+    "store_name": "プリキュア プリティストアオンライン（東映アニメーションオフィシャルストア内）",
+    "operator": "東映アニメーション株式会社",
+    "top_url": "https://store.toei-anim.co.jp/shop/ls_pages/precure.aspx",
+    "plush_url": "https://store.toei-anim.co.jp/shop/ls_pages/precure.aspx?itemPerPage=48&keyword=%E3%81%AC%E3%81%84%E3%81%90%E3%82%8B%E3%81%BF&genre=102803&dtype=Search&sort=exp2-d&isFilterKeyword=false&pageIndex=1",
+    "plush_url_type": "search",
+    "keywords": [
+      "プリキュア"
+    ],
+    "verified": false,
+    "status": "active",
+    "notes": "검색 결과가 JS 렌더링이라 미확인(페치 시 홈 화면만 표시). 프리큐어 전용 ぬいぐるみ 카테고리 없음. 봉제류는 주로 'プリプリおてだま'·마스코트. 전체 東映 'ぬいぐるみ・フィギュア' 카테고리: /shop/c/c18/",
+    "sources": [
+      "https://www.toei-anim.co.jp/precure_prettystore/",
+      "https://store.toei-anim.co.jp/shop/c/c18/",
+      "https://store.toei-anim.co.jp/shop/g/gMTP00008P1/"
+    ]
+  },
+  {
+    "id": "takara-tomy-mall",
+    "store_name": "タカラトミーモール",
+    "operator": "株式会社タカラトミー",
+    "top_url": "https://takaratomymall.jp/shop/",
+    "plush_url": "https://takaratomymall.jp/shop/goods/search.aspx?optionalcategory=Stuffed&search=true",
+    "plush_url_type": "category",
+    "keywords": [
+      "トミカ"
+    ],
+    "verified": false,
+    "status": "active",
+    "notes": "사이트 응답 없음(타임아웃)으로 직접 확인 불가. 검색 색인 타이틀 'ぬいぐるみ おもちゃ・グッズ通販'. 타카라토미 전체 봉제인형 목록이며 トミカ 관련 봉제는 극소수(トミカとトム 등).",
+    "sources": [
+      "https://takaratomymall.jp/shop/g/g4904790778896/",
+      "https://takaratomymall.jp/shop/c/cTmcT2mal/"
+    ]
+  },
+  {
+    "id": "jump-shop-online",
+    "store_name": "JUMP SHOP オンライン",
+    "operator": "株式会社集英社（ライセンス）／ベネリック株式会社",
+    "top_url": "https://jumpshop-benelic.com/",
+    "plush_url": "https://jumpshop-benelic.com/collections/all?filter.p.m.custom.category=%E3%81%AC%E3%81%84%E3%81%90%E3%82%8B%E3%81%BF%E3%83%BB%E3%82%AF%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3",
+    "plush_url_type": "category",
+    "keywords": [
+      "ジャンプ作品"
+    ],
+    "verified": false,
+    "status": "active",
+    "notes": "구 jumpshop-online.com은 jumpshop-benelic.com으로 301 리다이렉트. 'ぬいぐるみ・クッション' 필터 URL은 톱 페이지에서 확인, 필터 페이지는 HTTP 429로 직접 로드 불가. 쿠션 비중이 큼.",
+    "sources": [
+      "https://jumpshop-benelic.com/",
+      "https://jumpshop-online.com/"
+    ]
+  },
+  {
+    "id": "e-capcom",
+    "store_name": "イーカプコン",
+    "operator": "株式会社カプコン",
+    "top_url": "https://www.e-capcom.com/shop/default.aspx",
+    "plush_url": "https://www.e-capcom.com/shop/c/c52/",
+    "plush_url_type": "category",
+    "keywords": [
+      "モンスターハンター",
+      "アイルー",
+      "カプコン"
+    ],
+    "verified": true,
+    "status": "active",
+    "notes": "ぬいぐるみ 카테고리 165건 확인(モンスターハンター 봉제 다수, アイルー 포함). 대상 키워드 목록에 없어 keywords는 비움 → 'モンスターハンター'/'アイルー' 용. モンハン 장르 페이지: /shop/monsterhunter/r/r21/",
+    "sources": [
+      "https://www.e-capcom.com/shop/c/c52/",
+      "https://www.e-capcom.com/shop/g/gC00008891/"
+    ]
+  },
+  {
+    "id": "jellycat-japan",
+    "store_name": "Jellycat 日本正規輸入代理店（株）エストナ 公式オンラインショップ",
+    "operator": "株式会社エストナ（契約終了）",
+    "top_url": "https://toy.estona.shop/",
+    "plush_url": null,
+    "plush_url_type": "top_only",
+    "keywords": [],
+    "verified": false,
+    "status": "ended",
+    "notes": "エストナ의 Jellycat 대리점 계약 2025년 11월 28일 종료, 후속 일본 대리점 미정. 현재 해당 숍은 McHugs 등 타 브랜드 판매. 일본어 공식 온라인 스토어 없음(글로벌 jellycat.com은 HTTP 403).",
+    "sources": [
+      "https://www.estona.co.jp/news/1819/",
+      "https://toy.estona.shop/blog/2025/07/17/133254",
+      "https://www.estona.co.jp/"
+    ]
+  }
+]

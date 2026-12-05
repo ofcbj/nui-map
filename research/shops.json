@@ -1,0 +1,1510 @@
+[
+  {
+    "id": "pokemon-center-mega-tokyo",
+    "name_ja": "ポケモンセンターメガトウキョー",
+    "name_en": "Pokémon Center MEGA TOKYO",
+    "category": "character_official",
+    "address_ja": "〒170-6002 東京都豊島区東池袋3-1-2 サンシャインシティ アルパ2F",
+    "area": "池袋",
+    "lat": 35.728798,
+    "lng": 139.7192465,
+    "coords_confidence": "official_map_link",
+    "coords_source": "Google Maps marker (!3d/!4d) in official store page map link: https://shop.pokemon.co.jp/en/shop/pokemoncenter-megatokyo/",
+    "nearest_stations": [
+      "東池袋駅(東京メトロ有楽町線) 徒歩約3分",
+      "池袋駅(JR・東京メトロ・西武・東武) 徒歩約8分",
+      "東池袋四丁目停留場(都電荒川線) 徒歩約4分"
+    ],
+    "hours": "10:00–20:00(毎日)",
+    "closed_days": "記載なし(施設に準ずる・変更の可能性あり)",
+    "brands_characters": [
+      "ポケモン全般"
+    ],
+    "plush_notes": "都内最大級のポケモンセンター。全国共通のぬいぐるみラインナップ(各種サイズ)を幅広く扱う。店舗限定品の有無は時期により変わるため公式店舗ページのニュースで確認。同フロアに Pikachu Sweets by Pokémon Cafe。",
+    "official_url": "https://shop.pokemon.co.jp/en/shop/pokemoncenter-megatokyo/",
+    "sources": [
+      "https://www.pokemon.co.jp/shop/en/",
+      "https://shop.pokemon.co.jp/en/shop/pokemoncenter-megatokyo/"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "pokemon-center-shibuya",
+    "name_ja": "ポケモンセンターシブヤ",
+    "name_en": "Pokémon Center SHIBUYA",
+    "category": "character_official",
+    "address_ja": "〒150-8377 東京都渋谷区宇田川町15-1 渋谷PARCO 6F",
+    "area": "渋谷",
+    "lat": 35.6619997,
+    "lng": 139.6984094,
+    "coords_confidence": "official_map_link",
+    "coords_source": "Google Maps marker (!3d/!4d) in official store page map link: https://shop.pokemon.co.jp/en/shop/pokemoncenter-shibuya/",
+    "nearest_stations": [
+      "渋谷駅(JR山手線・埼京線、東急東横線・田園都市線、京王井の頭線、東京メトロ銀座線・半蔵門線・副都心線) 徒歩約5分"
+    ],
+    "hours": "10:00–21:00(毎日)",
+    "closed_days": "記載なし(渋谷PARCOに準ずる)",
+    "brands_characters": [
+      "ポケモン全般"
+    ],
+    "plush_notes": "全国共通のポケモンぬいぐるみを扱う。同じ渋谷PARCO 6FにNintendo TOKYO、CAPCOM STORE、JUMP SHOPなどがありフロア全体がゲーム/キャラクター系(ハシゴしやすい)。",
+    "official_url": "https://shop.pokemon.co.jp/en/shop/pokemoncenter-shibuya/",
+    "sources": [
+      "https://www.pokemon.co.jp/shop/en/",
+      "https://shop.pokemon.co.jp/en/shop/pokemoncenter-shibuya/"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "pokemon-center-tokyo-dx",
+    "name_ja": "ポケモンセンタートウキョーDX",
+    "name_en": "Pokémon Center TOKYO DX",
+    "category": "character_official",
+    "address_ja": "〒103-0027 東京都中央区日本橋2-11-2 日本橋髙島屋S.C. 東館5F",
+    "area": "日本橋",
+    "lat": 35.6802547,
+    "lng": 139.7742579,
+    "coords_confidence": "official_map_link",
+    "coords_source": "Google Maps marker (!3d/!4d) in official store page map link: https://shop.pokemon.co.jp/en/shop/pokemoncenter-tokyodx/",
+    "nearest_stations": [
+      "日本橋駅(東京メトロ銀座線・東西線) B2出口直結",
+      "日本橋駅(都営浅草線) 徒歩約4分",
+      "東京駅(JR) 八重洲北口 徒歩約5分"
+    ],
+    "hours": "10:30–21:00(毎日)",
+    "closed_days": "記載なし(施設に準ずる)",
+    "brands_characters": [
+      "ポケモン全般"
+    ],
+    "plush_notes": "全国共通のポケモンぬいぐるみ。ポケモンカフェ(予約制)併設。店舗限定品は時期により異なる。",
+    "official_url": "https://shop.pokemon.co.jp/en/shop/pokemoncenter-tokyodx/",
+    "sources": [
+      "https://www.pokemon.co.jp/shop/en/",
+      "https://shop.pokemon.co.jp/en/shop/pokemoncenter-tokyodx/"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "pokemon-center-skytree-town",
+    "name_ja": "ポケモンセンタースカイツリータウン",
+    "name_en": "Pokémon Center SKYTREE TOWN",
+    "category": "character_official",
+    "address_ja": "〒131-0045 東京都墨田区押上1-1-2 東京スカイツリータウン・ソラマチ イーストヤード4F",
+    "area": "押上・スカイツリー",
+    "lat": 35.7101973,
+    "lng": 139.8126427,
+    "coords_confidence": "official_map_link",
+    "coords_source": "Google Maps marker (!3d/!4d) in official store page map link: https://shop.pokemon.co.jp/en/shop/pokemoncenter-skytreetown/",
+    "nearest_stations": [
+      "とうきょうスカイツリー駅(東武スカイツリーライン)",
+      "押上駅(東武・東京メトロ半蔵門線・京成押上線・都営浅草線)"
+    ],
+    "hours": "10:00–21:00(毎日)",
+    "closed_days": "記載なし(施設に準ずる)",
+    "brands_characters": [
+      "ポケモン全般"
+    ],
+    "plush_notes": "全国共通のポケモンぬいぐるみ。ソラマチ内には他にもどんぐり共和国・サンリオ・ディズニーストア・カービィカフェ THE STORE・キデイランド系ショップがあり、ぬいぐるみ巡りの拠点になる。",
+    "official_url": "https://shop.pokemon.co.jp/en/shop/pokemoncenter-skytreetown/",
+    "sources": [
+      "https://www.pokemon.co.jp/shop/en/",
+      "https://shop.pokemon.co.jp/en/shop/pokemoncenter-skytreetown/"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "sanrio-nishiginza",
+    "name_ja": "Sanrio NISHIGINZA店",
+    "name_en": "Sanrio Nishiginza (former Sanrio World Ginza)",
+    "category": "character_official",
+    "address_ja": "東京都中央区銀座4-1先 西銀座 2F",
+    "area": "銀座",
+    "lat": 35.673046,
+    "lng": 139.76355,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI geocode of 銀座四丁目1番 (address is '4-1先', so block-level approximation)",
+    "nearest_stations": [
+      "有楽町駅(JR)",
+      "銀座駅(東京メトロ銀座線・丸ノ内線・日比谷線)"
+    ],
+    "hours": "11:00–20:00(毎日)",
+    "closed_days": "記載なし",
+    "brands_characters": [
+      "サンリオキャラクター全般",
+      "ハローキティ",
+      "マイメロディ",
+      "クロミ",
+      "シナモロール",
+      "ポムポムプリン",
+      "ポチャッコ",
+      "ハンギョドン"
+    ],
+    "plush_notes": "公式ページで『世界最大級のサンリオ旗艦店』と記載。旧『サンリオワールドギンザ』と同住所(西銀座2F)で、店名が変更されたとみられる(改称時期は未確認)。全キャラクターのぬいぐるみ・マスコットを幅広く扱う。",
+    "official_url": "https://stores.sanrio.co.jp/1703100",
+    "sources": [
+      "https://stores.sanrio.co.jp/東京都",
+      "https://stores.sanrio.co.jp/1703100",
+      "https://corporate.sanrio.co.jp/news/assets/pdf/2009/20220419114506504s.pdf"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "sanrio-harajuku",
+    "name_ja": "Sanrio 原宿店",
+    "name_en": "Sanrio Harajuku",
+    "category": "character_official",
+    "address_ja": "東京都渋谷区神宮前1-16-4 竹下通りスクエア 1F・2F",
+    "area": "原宿",
+    "lat": 35.671322,
+    "lng": 139.704391,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI address geocode (国土地理院 住所検索) of the published address",
+    "nearest_stations": [
+      "原宿駅(JR山手線)",
+      "明治神宮前〈原宿〉駅(東京メトロ千代田線・副都心線)"
+    ],
+    "hours": "11:00–19:00(毎日)",
+    "closed_days": "記載なし",
+    "brands_characters": [
+      "サンリオキャラクター全般",
+      "ハローキティ",
+      "マイメロディ",
+      "クロミ",
+      "シナモロール",
+      "ポムポムプリン",
+      "ポチャッコ",
+      "ハンギョドン"
+    ],
+    "plush_notes": "竹下通りの2フロア店舗。同ビル3FにSANRIO CAFE 原宿店。",
+    "official_url": "https://stores.sanrio.co.jp/8857100",
+    "sources": [
+      "https://stores.sanrio.co.jp/東京都",
+      "https://stores.sanrio.co.jp/8857100"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "sanrio-ikebukuro",
+    "name_ja": "Sanrio 池袋店",
+    "name_en": "Sanrio Ikebukuro",
+    "category": "character_official",
+    "address_ja": "東京都豊島区東池袋1-12-10 ヤンズビル 1F・2F",
+    "area": "池袋",
+    "lat": 35.7295,
+    "lng": 139.714355,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI address geocode (国土地理院 住所検索) of the published address",
+    "nearest_stations": [
+      "池袋駅(JR ほか)"
+    ],
+    "hours": "11:30–20:00(毎日)。新商品発売日などは10:00開店の特別営業あり",
+    "closed_days": "記載なし",
+    "brands_characters": [
+      "サンリオキャラクター全般",
+      "ハローキティ",
+      "マイメロディ",
+      "クロミ",
+      "シナモロール",
+      "ポムポムプリン",
+      "ポチャッコ",
+      "ハンギョドン"
+    ],
+    "plush_notes": "旧サンリオギフトゲート池袋店系の直営店(2フロア)。池袋には他にサンシャインシティアルパB1Fの『Sanrio vivitix』、東武百貨店池袋店1Fのサンリオもある。",
+    "official_url": "https://stores.sanrio.co.jp/4431100",
+    "sources": [
+      "https://stores.sanrio.co.jp/東京都",
+      "https://stores.sanrio.co.jp/4431100"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "sanrio-shinjuku",
+    "name_ja": "Sanrio 新宿店",
+    "name_en": "Sanrio Shinjuku",
+    "category": "character_official",
+    "address_ja": "東京都新宿区新宿3-17-7 紀伊國屋書店新宿本店 1F 名店街",
+    "area": "新宿",
+    "lat": 35.691921,
+    "lng": 139.702774,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI address geocode (国土地理院 住所検索) of the published address",
+    "nearest_stations": [
+      "新宿駅(JR・各線)",
+      "新宿三丁目駅(東京メトロ丸ノ内線・副都心線、都営新宿線)"
+    ],
+    "hours": "11:00–20:00(毎日)",
+    "closed_days": "記載なし",
+    "brands_characters": [
+      "サンリオキャラクター全般",
+      "ハローキティ",
+      "マイメロディ",
+      "クロミ",
+      "シナモロール",
+      "ポムポムプリン",
+      "ポチャッコ",
+      "ハンギョドン"
+    ],
+    "plush_notes": "紀伊國屋書店本店1Fの直営店。新宿には他に京王百貨店7F、ルミネエスト新宿3F(Sanrio now !!!)、新宿タカシマヤ9Fにもサンリオ売場あり。",
+    "official_url": "https://stores.sanrio.co.jp/1129100",
+    "sources": [
+      "https://stores.sanrio.co.jp/東京都",
+      "https://stores.sanrio.co.jp/1129100"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "sanrio-shibuya109",
+    "name_ja": "Sanrio SHIBUYA109渋谷店",
+    "name_en": "Sanrio SHIBUYA109",
+    "category": "character_official",
+    "address_ja": "東京都渋谷区道玄坂2-29-1 SHIBUYA109 6F",
+    "area": "渋谷",
+    "lat": 35.659466,
+    "lng": 139.698898,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI address geocode (国土地理院 住所検索) of the published address",
+    "nearest_stations": [
+      "渋谷駅(JR・東京メトロ・東急・京王井の頭線)"
+    ],
+    "hours": "10:00–21:00(当面時間変更中との記載あり)",
+    "closed_days": "記載なし",
+    "brands_characters": [
+      "サンリオキャラクター全般",
+      "ハローキティ",
+      "マイメロディ",
+      "クロミ",
+      "シナモロール",
+      "ポムポムプリン",
+      "ポチャッコ",
+      "ハンギョドン"
+    ],
+    "plush_notes": "大人女性向けギフトショップと位置づけ。免税対応。渋谷にはMAGNET by SHIBUYA109にもSanrio SHIBUYA MAGNET店あり。",
+    "official_url": "https://stores.sanrio.co.jp/6352100",
+    "sources": [
+      "https://stores.sanrio.co.jp/東京都",
+      "https://stores.sanrio.co.jp/6352100"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "sanrio-ueno",
+    "name_ja": "Sanrio 上野店",
+    "name_en": "Sanrio Ueno",
+    "category": "character_official",
+    "address_ja": "東京都台東区上野4-8-6 プラザUビル 1F・2F",
+    "area": "上野",
+    "lat": 35.709614,
+    "lng": 139.773682,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI address geocode (国土地理院 住所検索) of the published address",
+    "nearest_stations": [
+      "上野駅(JR) 不忍口 徒歩約5分"
+    ],
+    "hours": "11:30–20:00(当面の間営業時間変更中)",
+    "closed_days": "記載なし",
+    "brands_characters": [
+      "サンリオキャラクター全般",
+      "ハローキティ",
+      "マイメロディ",
+      "クロミ",
+      "シナモロール",
+      "ポムポムプリン",
+      "ポチャッコ",
+      "ハンギョドン"
+    ],
+    "plush_notes": "旧サンリオギフトゲート上野店(2020年1月開店)。2フロア。",
+    "official_url": "https://stores.sanrio.co.jp/8122100",
+    "sources": [
+      "https://stores.sanrio.co.jp/東京都",
+      "https://stores.sanrio.co.jp/8122100",
+      "https://corporate.sanrio.co.jp/news/assets/pdf/2020/20220303141956962s.pdf"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "sanrio-asakusa",
+    "name_ja": "Sanrio 浅草店",
+    "name_en": "Sanrio Asakusa",
+    "category": "character_official",
+    "address_ja": "東京都台東区浅草1-17-5",
+    "area": "浅草",
+    "lat": 35.711533,
+    "lng": 139.7948,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI address geocode (国土地理院 住所検索) of the published address",
+    "nearest_stations": [
+      "浅草駅(東京メトロ銀座線) 徒歩約3分"
+    ],
+    "hours": "10:30–18:00(毎日)",
+    "closed_days": "記載なし",
+    "brands_characters": [
+      "サンリオキャラクター全般",
+      "ハローキティ",
+      "マイメロディ",
+      "クロミ",
+      "シナモロール",
+      "ポムポムプリン",
+      "ポチャッコ",
+      "ハンギョドン"
+    ],
+    "plush_notes": "旧サンリオギフトゲート浅草店(2019年4月開店)。観光客向け。閉店が18時と早めなので注意。",
+    "official_url": "https://stores.sanrio.co.jp/7940100",
+    "sources": [
+      "https://stores.sanrio.co.jp/東京都",
+      "https://stores.sanrio.co.jp/7940100",
+      "https://corporate.sanrio.co.jp/news/assets/pdf/2019/20220308103445935s.pdf"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "sanrio-tokyo-solamachi",
+    "name_ja": "Sanrio 東京ソラマチ店",
+    "name_en": "Sanrio Tokyo Solamachi",
+    "category": "character_official",
+    "address_ja": "東京都墨田区押上1-1-2 東京スカイツリータウン・ソラマチ イーストヤード4F",
+    "area": "押上・スカイツリー",
+    "lat": 35.7101973,
+    "lng": 139.8126427,
+    "coords_confidence": "estimated",
+    "coords_source": "Same building/floor as Pokémon Center SKYTREE TOWN (East Yard 4F); reused that official map marker",
+    "nearest_stations": [
+      "とうきょうスカイツリー駅(東武スカイツリーライン)",
+      "押上〈スカイツリー前〉駅(東京メトロ半蔵門線・都営浅草線・京成・東武)"
+    ],
+    "hours": "10:00–21:00(毎日)",
+    "closed_days": "記載なし",
+    "brands_characters": [
+      "サンリオキャラクター全般",
+      "ハローキティ",
+      "マイメロディ",
+      "クロミ",
+      "シナモロール",
+      "ポムポムプリン",
+      "ポチャッコ",
+      "ハンギョドン"
+    ],
+    "plush_notes": "トレンドキャラクターを中心に季節でテーマ・商品が変わる店舗。",
+    "official_url": "https://stores.sanrio.co.jp/6204110",
+    "sources": [
+      "https://stores.sanrio.co.jp/東京都",
+      "https://stores.sanrio.co.jp/6204110"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "hello-kitty-japan-divercity",
+    "name_ja": "Hello Kitty Japan ダイバーシティ東京 プラザ店",
+    "name_en": "Hello Kitty Japan DiverCity Tokyo Plaza",
+    "category": "character_official",
+    "address_ja": "東京都江東区青海1-1-10 ダイバーシティ東京 プラザ 2F",
+    "area": "お台場",
+    "lat": 35.625084,
+    "lng": 139.774078,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI address geocode (国土地理院 住所検索) of the published address",
+    "nearest_stations": [
+      "東京テレポート駅(りんかい線) 徒歩約3分",
+      "台場駅(ゆりかもめ) 徒歩約5分"
+    ],
+    "hours": "平日11:00–20:00 / 土日祝10:00–21:00",
+    "closed_days": "記載なし",
+    "brands_characters": [
+      "ハローキティ",
+      "サンリオキャラクター全般"
+    ],
+    "plush_notes": "サンリオ直営。期間ごとにテーマと商品が変わる。免税対応。同フロアに『HELLO KITTYのこんがりやき』。",
+    "official_url": "https://stores.sanrio.co.jp/6204120",
+    "sources": [
+      "https://stores.sanrio.co.jp/東京都",
+      "https://stores.sanrio.co.jp/6204120",
+      "https://corporate.sanrio.co.jp/news/assets/pdf/2021/20220228143319329s.pdf"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "chiikawaland-ikebukuro-parco",
+    "name_ja": "ちいかわらんど 池袋パルコ店",
+    "name_en": "Chiikawa Land Ikebukuro PARCO",
+    "category": "character_official",
+    "address_ja": "東京都豊島区南池袋1-28-2 池袋PARCO 本館B2F",
+    "area": "池袋",
+    "lat": 35.7308314,
+    "lng": 139.7124039,
+    "coords_confidence": "estimated",
+    "coords_source": "OpenStreetMap Nominatim result for building '池袋パルコ' (approximate)",
+    "nearest_stations": [
+      "池袋駅(JR・東京メトロ・西武・東武) 直結"
+    ],
+    "hours": null,
+    "closed_days": "施設に準ずる(営業時間は未確認:池袋PARCOの営業時間を要確認)",
+    "brands_characters": [
+      "ちいかわ",
+      "ハチワレ",
+      "うさぎ",
+      "モモンガ",
+      "くりまんじゅう",
+      "ラッコ"
+    ],
+    "plush_notes": "2026年4月3日開店の公式ショップ15店舗目(キデイランド運営)。開店時『ちょこっとポージングぬいぐるみ』(8種)を先行販売。ちいかわは入荷即完売・購入制限が多く、在庫変動が激しい。",
+    "official_url": "https://chiikawa-info.jp/ck_land.html",
+    "sources": [
+      "https://zaikei.co.jp/releases/3352952/",
+      "https://www.fun-japan.jp/jp/articles/14375"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "medium"
+  },
+  {
+    "id": "donguri-ikebukuro",
+    "name_ja": "ジブリがいっぱい どんぐり共和国 池袋店",
+    "name_en": "Donguri Republic Ikebukuro",
+    "category": "character_official",
+    "address_ja": "〒170-6090 東京都豊島区東池袋3-1 サンシャインシティ アルパB1F",
+    "area": "池袋",
+    "lat": 35.728798,
+    "lng": 139.7192465,
+    "coords_confidence": "estimated",
+    "coords_source": "Sunshine City Alpa; reused Pokémon Center MEGA TOKYO official map marker (same mall, different floor)",
+    "nearest_stations": [
+      "東池袋駅(東京メトロ有楽町線)",
+      "池袋駅(JR ほか)"
+    ],
+    "hours": "10:00–20:00",
+    "closed_days": "施設休館日に準ずる",
+    "brands_characters": [
+      "スタジオジブリ作品",
+      "トトロ",
+      "ネコバス",
+      "まっくろくろすけ",
+      "カオナシ",
+      "ジジ"
+    ],
+    "plush_notes": "トトロ等ジブリキャラクターのぬいぐるみ(サン・アロー製など)を多数扱う公式ショップ。",
+    "official_url": "https://www.benelic.com/donguri/shop/",
+    "sources": [
+      "https://www.benelic.com/donguri/shop/"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "donguri-solamachi",
+    "name_ja": "ジブリがいっぱい どんぐり共和国 東京スカイツリータウン・ソラマチ店",
+    "name_en": "Donguri Republic Tokyo Solamachi",
+    "category": "character_official",
+    "address_ja": "〒131-0045 東京都墨田区押上1-1-2 東京スカイツリータウン・ソラマチ2F",
+    "area": "押上・スカイツリー",
+    "lat": 35.710083,
+    "lng": 139.808609,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI geocode of 押上1-1-2 (Solamachi complex; floor 2F, exact yard not stated)",
+    "nearest_stations": [
+      "とうきょうスカイツリー駅(東武スカイツリーライン)",
+      "押上駅(各線)"
+    ],
+    "hours": "10:00–21:00",
+    "closed_days": "施設休館日に準ずる",
+    "brands_characters": [
+      "スタジオジブリ作品",
+      "トトロ",
+      "ネコバス",
+      "まっくろくろすけ",
+      "カオナシ",
+      "ジジ"
+    ],
+    "plush_notes": "ジブリ作品のぬいぐるみ・雑貨。",
+    "official_url": "https://www.benelic.com/donguri/shop/",
+    "sources": [
+      "https://www.benelic.com/donguri/shop/"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "donguri-divercity",
+    "name_ja": "ジブリがいっぱい どんぐり共和国 ダイバーシティ東京 プラザ店",
+    "name_en": "Donguri Republic DiverCity Tokyo Plaza",
+    "category": "character_official",
+    "address_ja": "東京都江東区青海1-1-10 ダイバーシティ東京 プラザ5F",
+    "area": "お台場",
+    "lat": 35.625084,
+    "lng": 139.774078,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI address geocode (国土地理院 住所検索) of the published address",
+    "nearest_stations": [
+      "東京テレポート駅(りんかい線)",
+      "台場駅(ゆりかもめ)"
+    ],
+    "hours": "平日11:00–20:00 / 土日祝10:00–21:00",
+    "closed_days": "施設休館日に準ずる",
+    "brands_characters": [
+      "スタジオジブリ作品",
+      "トトロ",
+      "ネコバス",
+      "まっくろくろすけ",
+      "カオナシ",
+      "ジジ"
+    ],
+    "plush_notes": "ジブリ作品のぬいぐるみ・雑貨。",
+    "official_url": "https://www.benelic.com/donguri/shop/",
+    "sources": [
+      "https://www.benelic.com/donguri/shop/"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "donguri-tachikawa",
+    "name_ja": "ジブリがいっぱい どんぐり共和国 ららぽーと立川立飛店",
+    "name_en": "Donguri Republic LaLaport Tachikawa Tachihi",
+    "category": "character_official",
+    "address_ja": "〒190-0015 東京都立川市泉町935-1 ららぽーと立川立飛3F",
+    "area": "立川",
+    "lat": 35.714058,
+    "lng": 139.411499,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI geocode of 泉町935番地 (large lot; approximate)",
+    "nearest_stations": [
+      "立飛駅(多摩都市モノレール)"
+    ],
+    "hours": "10:00–21:00",
+    "closed_days": "施設休館日に準ずる",
+    "brands_characters": [
+      "スタジオジブリ作品",
+      "トトロ",
+      "ネコバス",
+      "まっくろくろすけ",
+      "カオナシ",
+      "ジジ"
+    ],
+    "plush_notes": "多摩地区の店舗。同施設にディズニーストア ららぽーと立川立飛店もあり。",
+    "official_url": "https://www.benelic.com/donguri/shop/",
+    "sources": [
+      "https://www.benelic.com/donguri/shop/"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "medium"
+  },
+  {
+    "id": "nintendo-tokyo",
+    "name_ja": "Nintendo TOKYO",
+    "name_en": "Nintendo TOKYO",
+    "category": "character_official",
+    "address_ja": "〒150-8377 東京都渋谷区宇田川町15-1 渋谷PARCO 6F",
+    "area": "渋谷",
+    "lat": 35.6619997,
+    "lng": 139.6984094,
+    "coords_confidence": "estimated",
+    "coords_source": "Same building/floor as Pokémon Center SHIBUYA (Shibuya PARCO 6F); reused that official map marker",
+    "nearest_stations": [
+      "渋谷駅(JR・東京メトロ・東急・京王) 徒歩約5分"
+    ],
+    "hours": "10:00–21:00",
+    "closed_days": "渋谷PARCOに準ずる",
+    "brands_characters": [
+      "スーパーマリオ",
+      "星のカービィ",
+      "どうぶつの森",
+      "スプラトゥーン",
+      "ピクミン",
+      "ゼルダの伝説"
+    ],
+    "plush_notes": "任天堂オリジナル商品の店頭販売は Nintendo TOKYO/OSAKA/KYOTO/FUKUOKA のみ(公式FAQ)。マリオ・カービィ・どうぶつの森・ピクミン等のぬいぐるみを扱うが、具体的な品揃えは公式ページで未確認(要確認)。",
+    "official_url": "https://www.nintendo.com/jp/officialstore/",
+    "sources": [
+      "https://www.nintendo.com/jp/officialstore/index.html"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "medium"
+  },
+  {
+    "id": "kirby-cafe-the-store-tokyo",
+    "name_ja": "カービィカフェ THE STORE TOKYO",
+    "name_en": "Kirby Café THE STORE TOKYO",
+    "category": "character_official",
+    "address_ja": "東京都墨田区押上1-1-2 東京スカイツリータウン・ソラマチ イーストヤード4F 11番地",
+    "area": "押上・スカイツリー",
+    "lat": 35.7101973,
+    "lng": 139.8126427,
+    "coords_confidence": "estimated",
+    "coords_source": "Same building/floor as Pokémon Center SKYTREE TOWN (East Yard 4F); reused that official map marker. Official page has Google Maps short link https://maps.app.goo.gl/boNt27RHPkE3NwoV9 (coords not extracted)",
+    "nearest_stations": [
+      "とうきょうスカイツリー駅(東武スカイツリーライン)",
+      "押上駅(各線)"
+    ],
+    "hours": "10:00–21:00",
+    "closed_days": "記載なし",
+    "brands_characters": [
+      "星のカービィ",
+      "ワドルディ"
+    ],
+    "plush_notes": "カービィカフェ限定グッズのショップ(予約不要)。公式ページではぬいぐるみの扱いを明記しておらず、季節限定グッズ中心。ぬいぐるみの在庫は要確認。隣接してカービィカフェ TOKYO(予約制)。",
+    "official_url": "https://kirbycafe.jp/thestore/tokyo/",
+    "sources": [
+      "https://kirbycafe.jp/thestore/tokyo/",
+      "https://kirbycafe.jp/",
+      "https://www.famitsu.com/article/202601/64536"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "medium"
+  },
+  {
+    "id": "disney-flagship-tokyo",
+    "name_ja": "ディズニーフラッグシップ東京",
+    "name_en": "Disney Flagship Tokyo",
+    "category": "character_official",
+    "address_ja": "〒160-0022 東京都新宿区新宿3-17-5 T&TIIIビル",
+    "area": "新宿",
+    "lat": 35.691788,
+    "lng": 139.703064,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI address geocode (国土地理院 住所検索) of the published address",
+    "nearest_stations": [
+      "新宿三丁目駅(東京メトロ丸ノ内線・副都心線、都営新宿線) B6出口直結",
+      "新宿駅(JR) 徒歩約3分"
+    ],
+    "hours": "10:00–21:00(第三者情報。公式ページで未確認)",
+    "closed_days": "未確認",
+    "brands_characters": [
+      "ディズニー全般",
+      "ミッキー&フレンズ",
+      "くまのプーさん",
+      "ピクサー",
+      "スター・ウォーズ",
+      "マーベル"
+    ],
+    "plush_notes": "国内最大のディズニーストア(約1,710㎡、3フロア)。2026年10月以降B1Fに『くまのプーさん』原作100周年の装飾(報道)。公式店舗ページ(store.disney.co.jp/storeinfo/flagship-tokyo.html と disney.co.jp/store/storeinfo/262)は2026-12時点でニュースページへリダイレクトされ、営業時間を公式で確認できなかった。",
+    "official_url": "https://store.disney.co.jp/storeinfo/flagship-tokyo.html",
+    "sources": [
+      "https://www.disney.co.jp/store/storeinfo.html",
+      "https://www.timeout.com/tokyo/shopping/disney-flagship-tokyo",
+      "https://kids.rurubu.jp/article/246638/",
+      "https://tokyocheapo.com/place/disney-flagship-tokyo/"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "medium"
+  },
+  {
+    "id": "disney-store-shibuya-koendori",
+    "name_ja": "ディズニーストア 渋谷公園通り店",
+    "name_en": "Disney Store Shibuya Koen-dori",
+    "category": "character_official",
+    "address_ja": "〒150-0042 東京都渋谷区宇田川町20-15 ヒューマックスパビリオン渋谷公園通り",
+    "area": "渋谷",
+    "lat": 35.661255,
+    "lng": 139.700256,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI address geocode (国土地理院 住所検索) of the published address",
+    "nearest_stations": [
+      "渋谷駅(JR ハチ公口・東京メトロ6番出口ほか) 徒歩約5分"
+    ],
+    "hours": "平日11:00–20:00 / 土日祝10:00–20:00",
+    "closed_days": "定休日記載なし(年末年始は特別営業)",
+    "brands_characters": [
+      "ディズニー全般",
+      "ミッキー&フレンズ",
+      "ピクサー"
+    ],
+    "plush_notes": "複数フロアの大型店。発売日当日の取り置き・電話購入不可。",
+    "official_url": "https://www.disney.co.jp/store/storeinfo/101",
+    "sources": [
+      "https://www.disney.co.jp/store/storeinfo.html",
+      "https://www.disney.co.jp/store/storeinfo/101"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "disney-store-ikebukuro",
+    "name_ja": "ディズニーストア 池袋サンシャインシティアルパ店",
+    "name_en": "Disney Store Ikebukuro Sunshine City Alpa",
+    "category": "character_official",
+    "address_ja": "〒170-6090 東京都豊島区東池袋3-1-2 池袋サンシャインシティ アルパB1",
+    "area": "池袋",
+    "lat": 35.728798,
+    "lng": 139.7192465,
+    "coords_confidence": "estimated",
+    "coords_source": "Sunshine City Alpa; reused Pokémon Center MEGA TOKYO official map marker (same mall)",
+    "nearest_stations": [
+      "東池袋駅(東京メトロ有楽町線) 6・7番出口 徒歩約3分",
+      "池袋駅(JR ほか) 35番出口 徒歩約8分"
+    ],
+    "hours": "10:00–20:00",
+    "closed_days": "定休日記載なし(年末年始は特別営業)",
+    "brands_characters": [
+      "ディズニー全般",
+      "ミッキー&フレンズ",
+      "ピクサー"
+    ],
+    "plush_notes": "ディズニーストア標準のぬいぐるみラインナップ。",
+    "official_url": "https://www.disney.co.jp/store/storeinfo/164",
+    "sources": [
+      "https://www.disney.co.jp/store/storeinfo.html",
+      "https://www.disney.co.jp/store/storeinfo/164"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "disney-store-odaiba",
+    "name_ja": "ディズニーストア お台場アクアシティ店",
+    "name_en": "Disney Store Odaiba Aqua City",
+    "category": "character_official",
+    "address_ja": "〒135-0091 東京都港区台場1-7-1 アクアシティお台場3F",
+    "area": "お台場",
+    "lat": 35.627997,
+    "lng": 139.7731066,
+    "coords_confidence": "estimated",
+    "coords_source": "OpenStreetMap Nominatim result for building 'アクアシティお台場;3階' (approximate)",
+    "nearest_stations": [
+      "台場駅(ゆりかもめ) 徒歩約1分",
+      "東京テレポート駅(りんかい線) 徒歩約6分"
+    ],
+    "hours": "平日11:00–20:00 / 土日祝11:00–21:00",
+    "closed_days": "定休日記載なし(年末年始は特別営業)",
+    "brands_characters": [
+      "ディズニー全般",
+      "ミッキー&フレンズ",
+      "ピクサー"
+    ],
+    "plush_notes": "ディズニーストア標準のぬいぐるみラインナップ。",
+    "official_url": "https://www.disney.co.jp/store/storeinfo/185",
+    "sources": [
+      "https://www.disney.co.jp/store/storeinfo.html",
+      "https://www.disney.co.jp/store/storeinfo/185"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "disney-store-shinjuku-takashimaya",
+    "name_ja": "ディズニーストア 新宿高島屋店",
+    "name_en": "Disney Store Shinjuku Takashimaya",
+    "category": "character_official",
+    "address_ja": "〒151-8580 東京都渋谷区千駄ケ谷5-24-2 新宿高島屋9F",
+    "area": "新宿",
+    "lat": 35.684647,
+    "lng": 139.703354,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI address geocode (国土地理院 住所検索) of the published address",
+    "nearest_stations": [
+      "新宿駅(JR) 新南口 徒歩約2分",
+      "新宿三丁目駅(東京メトロ副都心線) B1直結 徒歩約3分"
+    ],
+    "hours": "10:30–19:30(1/1・1/2休業)",
+    "closed_days": "定休日記載なし(年末年始は特別営業)",
+    "brands_characters": [
+      "ディズニー全般",
+      "ミッキー&フレンズ",
+      "ピクサー"
+    ],
+    "plush_notes": "百貨店内店舗。同じ9Fにサンリオ売場あり。",
+    "official_url": "https://www.disney.co.jp/store/storeinfo/140",
+    "sources": [
+      "https://www.disney.co.jp/store/storeinfo.html",
+      "https://www.disney.co.jp/store/storeinfo/140"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "disney-store-solamachi",
+    "name_ja": "ディズニーストア 東京スカイツリータウン・ソラマチ店",
+    "name_en": "Disney Store Tokyo Skytree Town Solamachi",
+    "category": "character_official",
+    "address_ja": "〒131-0045 東京都墨田区押上1-1-2 東京スカイツリータウン・ソラマチ3F",
+    "area": "押上・スカイツリー",
+    "lat": 35.710083,
+    "lng": 139.808609,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI geocode of 押上1-1-2 (Solamachi complex; approximate within mall)",
+    "nearest_stations": [
+      "とうきょうスカイツリー駅(東武スカイツリーライン) 正面口すぐ",
+      "押上駅 B3・A2出口"
+    ],
+    "hours": "10:00–21:00",
+    "closed_days": "定休日記載なし(年末年始は特別営業)",
+    "brands_characters": [
+      "ディズニー全般",
+      "ミッキー&フレンズ",
+      "ピクサー"
+    ],
+    "plush_notes": "ディズニーストア標準のぬいぐるみラインナップ。",
+    "official_url": "https://www.disney.co.jp/store/storeinfo/252",
+    "sources": [
+      "https://www.disney.co.jp/store/storeinfo.html",
+      "https://www.disney.co.jp/store/storeinfo/252"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "moomin-shop-ginza",
+    "name_ja": "MOOMIN SHOP GINZA",
+    "name_en": "Moomin Shop Ginza",
+    "category": "character_official",
+    "address_ja": "東京都中央区銀座西3-1先 銀座インズ1 1F",
+    "area": "銀座",
+    "lat": 35.6748507,
+    "lng": 139.7648868,
+    "coords_confidence": "estimated",
+    "coords_source": "OpenStreetMap Nominatim result for building 'Ginza Inz (銀座インズ) — a tenant node in the same building' (approximate)",
+    "nearest_stations": [
+      "銀座駅(東京メトロ)",
+      "有楽町駅(JR)"
+    ],
+    "hours": "11:00–20:00(第三者ディレクトリ 2026-03更新)",
+    "closed_days": "未確認",
+    "brands_characters": [
+      "ムーミン",
+      "リトルミイ",
+      "スナフキン",
+      "ニョロニョロ"
+    ],
+    "plush_notes": "2022年12月開店のムーミン公式コンセプトショップ(松屋子会社が運営と報道)。ぬいぐるみの扱いは報道ベースで、公式店舗一覧ページは取得できず営業状況・品揃えは要確認。東京駅にはムーミンショップ パティスリー(菓子中心)もある。",
+    "official_url": null,
+    "sources": [
+      "https://www.bcnretail.com/market/detail/20221214_308109.html",
+      "https://matcha-jp.com/en/place-master/17526",
+      "https://www.walkerplus.com/article/1117373/"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "low"
+  },
+  {
+    "id": "mofusand-tokyo-harajuku",
+    "name_ja": "mofusand TOKYO",
+    "name_en": "mofusand TOKYO (Harajuku)",
+    "category": "character_official",
+    "address_ja": "東京都渋谷区神宮前3-23-6",
+    "area": "原宿",
+    "lat": 35.670563,
+    "lng": 139.707092,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI address geocode (国土地理院 住所検索) of the published address",
+    "nearest_stations": [
+      "原宿駅(JR) 竹下口 徒歩約6分",
+      "明治神宮前〈原宿〉駅(東京メトロ)"
+    ],
+    "hours": "12:00–20:00(開店時報道)",
+    "closed_days": "未確認",
+    "brands_characters": [
+      "mofusand",
+      "サメにゃん"
+    ],
+    "plush_notes": "2025年10月24日開店のmofusand初の常設店。年数回『コンセプトシリーズ』で商品が全面入れ替え(2026年10月23日から第4弾『WOODLANDS』と個人ブログ)。キャッシュレスのみ。ぬいぐるみ・マスコットはシリーズごとに入れ替わる。",
+    "official_url": null,
+    "sources": [
+      "https://premium.gamepedia.jp/hobby/archives/41926",
+      "https://essential-japan.com/news/the-first-ever-permanent-mofusand-store-is-set-to-open-in-harajuku/",
+      "https://www.walkerplus.com/article/1403354/",
+      "https://baila.hpplus.jp/blogs/kanzaki_sakura/84791"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "medium"
+  },
+  {
+    "id": "solamachi-3f-kiddyland-character-shops",
+    "name_ja": "東京スカイツリータウン・ソラマチ 3F キャラクターショップ(スヌーピータウンショップ/リラックマストア/すみっコぐらしショップ/miffy style)",
+    "name_en": "Tokyo Solamachi 3F character shops (Snoopy Town / Rilakkuma Store / Sumikko Gurashi Shop / miffy style)",
+    "category": "character_official",
+    "address_ja": "〒131-0045 東京都墨田区押上1-1-2 東京スカイツリータウン・ソラマチ3F",
+    "area": "押上・スカイツリー",
+    "lat": 35.710083,
+    "lng": 139.808609,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI geocode of 押上1-1-2 (Solamachi complex; shops are on 3F, exact yard not stated)",
+    "nearest_stations": [
+      "とうきょうスカイツリー駅(東武スカイツリーライン)",
+      "押上駅(各線)"
+    ],
+    "hours": "10:00–21:00",
+    "closed_days": "施設に準ずる",
+    "brands_characters": [
+      "スヌーピー(PEANUTS)",
+      "リラックマ",
+      "コリラックマ",
+      "キイロイトリ",
+      "すみっコぐらし",
+      "ミッフィー"
+    ],
+    "plush_notes": "キデイランド運営のキャラクター専門店がソラマチ3Fに集まる(各公式ショップリストで3Fと記載)。スヌーピータウンショップ ソラマチ店 TEL 03-6658-8101。個別店舗ではなくまとめて1ピンとして登録。",
+    "official_url": "https://www.kiddyland.co.jp/shoplist/rilakkumastore/",
+    "sources": [
+      "https://www.kiddyland.co.jp/shoplist/rilakkumastore/",
+      "https://www.kiddyland.co.jp/shoplist/sumikko_gurashi_shop/",
+      "https://www.kiddyland.co.jp/shoplist/miffystyle/",
+      "https://town.snoopy.co.jp/shoplist"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "medium"
+  },
+  {
+    "id": "kiddyland-harajuku",
+    "name_ja": "キデイランド 原宿店",
+    "name_en": "Kiddy Land Harajuku",
+    "category": "toy_store",
+    "address_ja": "〒150-0001 東京都渋谷区神宮前6-1-9",
+    "area": "原宿",
+    "lat": 35.667809,
+    "lng": 139.706512,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI address geocode (国土地理院 住所検索) of the published address",
+    "nearest_stations": [
+      "明治神宮前〈原宿〉駅(東京メトロ千代田線・副都心線)",
+      "原宿駅(JR山手線)"
+    ],
+    "hours": "11:00–20:00",
+    "closed_days": "記載なし(予告なく変更の場合あり)",
+    "brands_characters": [
+      "ちいかわ",
+      "スヌーピー(PEANUTS)",
+      "リラックマ",
+      "すみっコぐらし",
+      "星のカービィ",
+      "ディズニー",
+      "サンリオ",
+      "ジブリ"
+    ],
+    "plush_notes": "表参道の大型キャラクター玩具店。公式で確認できたフロア内ショップ: B1F スヌーピータウンショップ 原宿店 / 1F ちいかわらんど 原宿店(2025年10月10日に1F全体へ増床、約1.5倍) / 2F カービィ PPPマーケット / 4F リラックマストア・すみっコぐらしショップ。2Fディズニー・アベニュー、4Fハローキティ売場は第三者情報(未確認)。miffy style 原宿店は2026年3月30日に閉店しオモカド店へ移転。",
+    "official_url": "https://www.kiddyland.co.jp/shoplist/harajuku/",
+    "sources": [
+      "https://www.kiddyland.co.jp/shoplist/",
+      "https://www.kiddyland.co.jp/shoplist/harajuku/",
+      "https://town.snoopy.co.jp/shoplist",
+      "https://www.kiddyland.co.jp/shoplist/rilakkumastore/",
+      "https://www.kiddyland.co.jp/shoplist/sumikko_gurashi_shop/",
+      "https://www.kiddyland.co.jp/shoplist/kirby_pppmarket/",
+      "https://www.kiddyland.co.jp/shoplist/miffystyle/",
+      "https://zaikei.co.jp/releases/3108536/",
+      "https://www.crank-in.net/trend/report/175018/1"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "kiddyland-shinjuku",
+    "name_ja": "キデイランド 新宿店",
+    "name_en": "Kiddy Land Shinjuku",
+    "category": "toy_store",
+    "address_ja": "〒160-0022 東京都新宿区新宿3-23-17 オカダヤビル 1F～4F",
+    "area": "新宿",
+    "lat": 35.692833,
+    "lng": 139.700928,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI address geocode (国土地理院 住所検索) of the published address",
+    "nearest_stations": [
+      "新宿三丁目駅(東京メトロ・都営新宿線)",
+      "新宿駅(JR ほか) 東口"
+    ],
+    "hours": "10:30–20:30",
+    "closed_days": "記載なし(予告なく変更の場合あり)",
+    "brands_characters": [
+      "ちいかわ",
+      "スヌーピー(PEANUTS)",
+      "リラックマ",
+      "すみっコぐらし",
+      "ミッフィー",
+      "星のカービィ"
+    ],
+    "plush_notes": "2025年4月25日開業の4フロア店舗。2F ちいかわらんど 新宿店(開業時『関東最大級』と報道)、4F スヌーピータウンショップ/リラックマストア/すみっコぐらしショップ/miffy style、カービィ PPPマーケット(階不明)。",
+    "official_url": "https://www.kiddyland.co.jp/shoplist/shinjuku/",
+    "sources": [
+      "https://www.kiddyland.co.jp/shoplist/",
+      "https://www.kiddyland.co.jp/shoplist/shinjuku/",
+      "https://town.snoopy.co.jp/shoplist",
+      "https://www.kiddyland.co.jp/shoplist/rilakkumastore/",
+      "https://www.kiddyland.co.jp/shoplist/sumikko_gurashi_shop/",
+      "https://www.kiddyland.co.jp/shoplist/miffystyle/",
+      "https://www.kiddyland.co.jp/shoplist/kirby_pppmarket/",
+      "https://www.atpress.ne.jp/news/433015",
+      "https://www.walkerplus.com/article/1259058/"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "kiddyland-omokado",
+    "name_ja": "キデイランド オモカド店",
+    "name_en": "Kiddy Land Omokado (Omotesando)",
+    "category": "toy_store",
+    "address_ja": "〒150-0001 東京都渋谷区神宮前4-30-3 表参道「オモカド」4階",
+    "area": "原宿",
+    "lat": 35.668392,
+    "lng": 139.706177,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI address geocode (国土地理院 住所検索) of the published address",
+    "nearest_stations": [
+      "明治神宮前〈原宿〉駅(東京メトロ) 徒歩約1分"
+    ],
+    "hours": "11:00–20:00",
+    "closed_days": "記載なし(予告なく変更の場合あり)",
+    "brands_characters": [
+      "ミッフィー",
+      "キデイランド取扱キャラクター"
+    ],
+    "plush_notes": "2026年4月24日開業。miffy style 原宿店がここへ移転(公式)。同ビル3Fにちいかわベーカリー(飲食中心)。店内のその他コーナー構成は未確認。",
+    "official_url": "https://www.kiddyland.co.jp/shoplist/omokado/",
+    "sources": [
+      "https://www.kiddyland.co.jp/shoplist/",
+      "https://www.kiddyland.co.jp/shoplist/omokado/",
+      "https://www.kiddyland.co.jp/shoplist/miffystyle/",
+      "https://www.fun-japan.jp/jp/articles/14375"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "medium"
+  },
+  {
+    "id": "kiddyland-ikebukuro-sunshine",
+    "name_ja": "キデイランド 池袋サンシャインシティ店",
+    "name_en": "Kiddy Land Ikebukuro Sunshine City",
+    "category": "toy_store",
+    "address_ja": "〒170-6002 東京都豊島区東池袋3-1-2 サンシャインシティアルパ2階",
+    "area": "池袋",
+    "lat": 35.728798,
+    "lng": 139.7192465,
+    "coords_confidence": "estimated",
+    "coords_source": "Same mall/floor (Alpa 2F) as Pokémon Center MEGA TOKYO; reused that official map marker",
+    "nearest_stations": [
+      "東池袋駅(東京メトロ有楽町線)",
+      "池袋駅(JR ほか)"
+    ],
+    "hours": "10:00–20:00",
+    "closed_days": "記載なし(予告なく変更の場合あり)",
+    "brands_characters": [
+      "スヌーピー(PEANUTS)",
+      "リラックマ",
+      "すみっコぐらし"
+    ],
+    "plush_notes": "同住所でリラックマストア・すみっコぐらしショップ・スヌーピータウンショップ池袋サンシャインシティ店(TEL別)が公式リストに掲載。ポケモンセンターメガトウキョーと同じアルパ2F。",
+    "official_url": "https://www.kiddyland.co.jp/shoplist/ikebukuro_sunshine/",
+    "sources": [
+      "https://www.kiddyland.co.jp/shoplist/",
+      "https://www.kiddyland.co.jp/shoplist/ikebukuro_sunshine/",
+      "https://town.snoopy.co.jp/shoplist",
+      "https://www.kiddyland.co.jp/shoplist/rilakkumastore/",
+      "https://www.kiddyland.co.jp/shoplist/sumikko_gurashi_shop/"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "kiddyland-kichijoji",
+    "name_ja": "キデイランド 吉祥寺店",
+    "name_en": "Kiddy Land Kichijoji",
+    "category": "toy_store",
+    "address_ja": "〒180-0004 東京都武蔵野市吉祥寺本町1-11-5 コピス吉祥寺 A館6階",
+    "area": "吉祥寺",
+    "lat": 35.705013,
+    "lng": 139.57933,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI address geocode (国土地理院 住所検索) of the published address",
+    "nearest_stations": [
+      "吉祥寺駅(JR中央線・総武線、京王井の頭線)"
+    ],
+    "hours": "10:00–21:00",
+    "closed_days": "記載なし(予告なく変更の場合あり)",
+    "brands_characters": [
+      "スヌーピー(PEANUTS)",
+      "リラックマ",
+      "すみっコぐらし",
+      "ミッフィー"
+    ],
+    "plush_notes": "同フロアにスヌーピータウンショップ吉祥寺店・リラックマストア・すみっコぐらしショップ・miffy style 吉祥寺店(公式リスト)。",
+    "official_url": "https://www.kiddyland.co.jp/shoplist/kichijyouji/",
+    "sources": [
+      "https://www.kiddyland.co.jp/shoplist/",
+      "https://www.kiddyland.co.jp/shoplist/kichijyouji/",
+      "https://town.snoopy.co.jp/shoplist",
+      "https://www.kiddyland.co.jp/shoplist/rilakkumastore/",
+      "https://www.kiddyland.co.jp/shoplist/sumikko_gurashi_shop/",
+      "https://www.kiddyland.co.jp/shoplist/miffystyle/"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "kiddyland-futakotamagawa",
+    "name_ja": "キデイランド 二子玉川店",
+    "name_en": "Kiddy Land Futakotamagawa",
+    "category": "toy_store",
+    "address_ja": "〒158-0094 東京都世田谷区玉川2-21-1 二子玉川ライズ・ショッピングセンター タウンフロント6階",
+    "area": "二子玉川",
+    "lat": 35.611366,
+    "lng": 139.628525,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI address geocode (国土地理院 住所検索) of the published address",
+    "nearest_stations": [
+      "二子玉川駅(東急田園都市線・大井町線)"
+    ],
+    "hours": "10:00–20:00",
+    "closed_days": "記載なし(予告なく変更の場合あり)",
+    "brands_characters": [
+      "スヌーピー(PEANUTS)",
+      "キデイランド取扱キャラクター"
+    ],
+    "plush_notes": "同フロアにスヌーピータウンショップ二子玉川店。二子玉川ライズにはディズニーストア二子玉川ライズS.C.店もある。",
+    "official_url": "https://www.kiddyland.co.jp/shoplist/futakotamagawa/",
+    "sources": [
+      "https://www.kiddyland.co.jp/shoplist/",
+      "https://www.kiddyland.co.jp/shoplist/futakotamagawa/",
+      "https://town.snoopy.co.jp/shoplist"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "kiddyland-hikarigaoka",
+    "name_ja": "キデイランド 光が丘店",
+    "name_en": "Kiddy Land Hikarigaoka",
+    "category": "toy_store",
+    "address_ja": "〒179-0072 東京都練馬区光が丘5-1-1 光が丘IMA 4階",
+    "area": "光が丘",
+    "lat": 35.76001,
+    "lng": 139.628372,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI geocode of 光が丘五丁目1番 (large block; approximate)",
+    "nearest_stations": [
+      "光が丘駅(都営大江戸線)"
+    ],
+    "hours": "10:00–21:00(変更の場合あり)",
+    "closed_days": "記載なし(予告なく変更の場合あり)",
+    "brands_characters": [
+      "キデイランド取扱キャラクター"
+    ],
+    "plush_notes": "郊外ショッピングセンター内の一般店。キャラクター専門コーナーの有無は未確認。",
+    "official_url": "https://www.kiddyland.co.jp/shoplist/hikarigaoka/",
+    "sources": [
+      "https://www.kiddyland.co.jp/shoplist/",
+      "https://www.kiddyland.co.jp/shoplist/hikarigaoka/"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "medium"
+  },
+  {
+    "id": "hakuhinkan-toy-park-ginza",
+    "name_ja": "博品館TOY PARK 銀座本店",
+    "name_en": "Hakuhinkan Toy Park Ginza",
+    "category": "toy_store",
+    "address_ja": "〒104-8132 東京都中央区銀座8-8-11",
+    "area": "銀座",
+    "lat": 35.667744,
+    "lng": 139.761063,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI address geocode (国土地理院 住所検索) of the published address",
+    "nearest_stations": [
+      "新橋駅(JR・東京メトロ銀座線・都営浅草線)",
+      "銀座駅(東京メトロ)"
+    ],
+    "hours": "11:00–20:00",
+    "closed_days": "記載なし",
+    "brands_characters": [
+      "シュタイフ",
+      "サンリオ",
+      "ディズニー",
+      "各種キャラクター"
+    ],
+    "plush_notes": "2Fが『ぬいぐるみ&キャラクター』フロア(公式フロアガイド)。2Fにシュタイフ公式の『Steiff Shop』あり(シュタイフ公式取扱店リスト)。キャラクター別の構成は未確認。",
+    "official_url": "https://www.hakuhinkan.co.jp/toypark/",
+    "sources": [
+      "https://www.hakuhinkan.co.jp/toypark/",
+      "https://www.steiff.co.jp/shop/"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "yodobashi-akiba",
+    "name_ja": "ヨドバシカメラ マルチメディアAkiba",
+    "name_en": "Yodobashi Camera Multimedia Akiba",
+    "category": "toy_store",
+    "address_ja": "〒101-0028 東京都千代田区神田花岡町1-1",
+    "area": "秋葉原",
+    "lat": 35.698639,
+    "lng": 139.774612,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI address geocode (国土地理院 住所検索) of the published address",
+    "nearest_stations": [
+      "秋葉原駅(JR) 昭和通り口直結",
+      "秋葉原駅(東京メトロ日比谷線・つくばエクスプレス)"
+    ],
+    "hours": "9:30–22:00",
+    "closed_days": "年中無休",
+    "brands_characters": [
+      "各種キャラクター(未確認)"
+    ],
+    "plush_notes": "家電量販店のおもちゃ・ホビー売場。ぬいぐるみ売場の階・規模は公式ページを取得できず未確認(公式サイトがタイムアウト)。一般には上層階におもちゃ・ホビー売場がある。要現地/公式確認。",
+    "official_url": "https://www.yodobashi.com/ec/store/0018/",
+    "sources": [
+      "https://www.gltjp.com/ja/directory/item/14049/"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "low"
+  },
+  {
+    "id": "tokyo-character-street",
+    "name_ja": "東京キャラクターストリート(東京駅一番街)",
+    "name_en": "Tokyo Character Street (Tokyo Station First Avenue)",
+    "category": "complex",
+    "address_ja": "〒100-0005 東京都千代田区丸の内1-9-1 東京駅一番街 B1F(一部1F)",
+    "area": "東京駅",
+    "lat": 35.6824626,
+    "lng": 139.7688421,
+    "coords_confidence": "official_map_link",
+    "coords_source": "Google Maps marker in Pokémon Store Tokyo Station Shop official page (store is inside Character Street): https://shop.pokemon.co.jp/en/shop/pokemonstore-tokyo-station/",
+    "nearest_stations": [
+      "東京駅(JR各線・東京メトロ丸ノ内線) 八重洲地下中央口/日本橋口すぐ"
+    ],
+    "hours": "10:00–20:30(毎日。各店同じ)",
+    "closed_days": "年中無休",
+    "brands_characters": [
+      "ポケモン",
+      "サンリオ",
+      "ジブリ",
+      "リラックマ",
+      "すみっコぐらし",
+      "ミッフィー",
+      "スヌーピー",
+      "ちいかわ",
+      "星のカービィ",
+      "くまのプーさん",
+      "mofusand",
+      "クレヨンしんちゃん",
+      "プリキュア",
+      "こうぺんちゃん",
+      "トミカ",
+      "ジャンプ作品"
+    ],
+    "plush_notes": "約20店のキャラクターショップが集まる。2週間ごとに入れ替わるポップアップ/ワゴンあり。東京駅店限定(駅長・制服デザイン等)の商品が多い。2026年後半に再編が続いている。",
+    "official_url": "https://www.tokyoeki-1bangai.co.jp/street/character",
+    "sources": [
+      "https://www.gltjp.com/en/directory/item/14315",
+      "https://shop.pokemon.co.jp/en/shop/pokemonstore-tokyo-station/",
+      "https://stores.sanrio.co.jp/8865100",
+      "https://www.benelic.com/donguri/shop/",
+      "https://www.kiddyland.co.jp/shoplist/rilakkumastore/",
+      "https://www.kiddyland.co.jp/shoplist/sumikko_gurashi_shop/",
+      "https://www.kiddyland.co.jp/shoplist/miffystyle/",
+      "https://town.snoopy.co.jp/shoplist",
+      "https://kirbycafe.jp/petit/tokyo/",
+      "https://premium.gamepedia.jp/hobby/archives/262920",
+      "https://www.gamespark.jp/release/prtimes/20261118/329149.html",
+      "https://bestcalendar.jp/press/153493"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high",
+    "inside": [
+      {
+        "name": "ポケモンストア 東京駅店",
+        "verified": "official",
+        "note": "公式表記は東京駅一番街1F。10:00–20:30",
+        "source": "https://shop.pokemon.co.jp/en/shop/pokemonstore-tokyo-station/"
+      },
+      {
+        "name": "Sanrio 東京キャラクターストリート店",
+        "verified": "official",
+        "note": "東京駅一番街1F、TEL 03-5220-9100",
+        "source": "https://stores.sanrio.co.jp/8865100"
+      },
+      {
+        "name": "ジブリがいっぱい どんぐり共和国 東京駅店",
+        "verified": "official",
+        "note": "B1F、TEL 03-5222-7871",
+        "source": "https://www.benelic.com/donguri/shop/"
+      },
+      {
+        "name": "リラックマストア&すみっコぐらしshop 東京駅店",
+        "verified": "official+press",
+        "note": "2026年10月20日に2店舗を統合してリニューアル(10/15–19休業)",
+        "source": "https://www.kiddyland.co.jp/shoplist/rilakkumastore/"
+      },
+      {
+        "name": "miffy style 東京駅店",
+        "verified": "official",
+        "note": "B1F",
+        "source": "https://www.kiddyland.co.jp/shoplist/miffystyle/"
+      },
+      {
+        "name": "スヌーピータウンショップ 東京駅店",
+        "verified": "official+press",
+        "note": "2026年12月4日にストリート内で移転・増床リニューアル(約20.83坪)",
+        "source": "https://www.gamespark.jp/release/prtimes/20261118/329149.html"
+      },
+      {
+        "name": "ちいかわらんど TOKYO Station",
+        "verified": "third_party",
+        "note": "2024年3月に約2倍へ拡張と報道",
+        "source": "https://www.gltjp.com/en/directory/item/14315"
+      },
+      {
+        "name": "カービィカフェ PETIT 東京駅店",
+        "verified": "official",
+        "note": "テイクアウトスイーツ専門(グッズ扱いは要確認)、TEL 03-6810-0427",
+        "source": "https://kirbycafe.jp/petit/tokyo/"
+      },
+      {
+        "name": "The POOH SHOP 東京駅 by marimo craft",
+        "verified": "press",
+        "note": "2026年10月14日開店のくまのプーさん公式ショップ",
+        "source": "https://bestcalendar.jp/press/153493"
+      },
+      {
+        "name": "mofusand もふもふストア",
+        "verified": "third_party",
+        "note": "2026-12時点の営業継続は未確認",
+        "source": "https://www.gltjp.com/ja/directory/item/18745/"
+      },
+      {
+        "name": "JUMP SHOP 東京駅店",
+        "verified": "official_pdf_mention",
+        "note": "ぬいぐるみの比重は低い可能性",
+        "source": "https://benelic.com/jumpshop/wp-content/uploads/2026/03/02181309/0302.pdf"
+      },
+      {
+        "name": "クレヨンしんちゃんオフィシャルショップ / プリキュア プリティストア / こうぺんちゃん はなまるステーション / TOMICA SHOP / LINE CREATORS SHOP",
+        "verified": "third_party",
+        "note": "gltjp(2025-08更新)に掲載",
+        "source": "https://www.gltjp.com/en/directory/item/14315"
+      }
+    ]
+  },
+  {
+    "id": "animate-ikebukuro",
+    "name_ja": "アニメイト池袋本店",
+    "name_en": "Animate Ikebukuro Main Store",
+    "category": "anime_goods",
+    "address_ja": "〒170-0013 東京都豊島区東池袋1-20-7",
+    "area": "池袋",
+    "lat": 35.731079,
+    "lng": 139.715378,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI address geocode (国土地理院 住所検索) of the published address",
+    "nearest_stations": [
+      "池袋駅(JR ほか) 東口 徒歩約5分"
+    ],
+    "hours": "10:00–21:00",
+    "closed_days": "記載なし",
+    "brands_characters": [
+      "アニメ・ゲーム作品全般(作品ごとに入れ替わり)"
+    ],
+    "plush_notes": "公式フロアガイドで4Fに『ぬいぐるみ』コーナー(新作グッズ・ぬいぐるみ)。5Fはキャラクターグッズ最大級(トレーディング・キーホルダー)。ぬいキーホルダー/ぬいぐるみマスコット類が豊富。",
+    "official_url": "https://www.animate.co.jp/shop/ikebukuro/",
+    "sources": [
+      "https://www.animate.co.jp/shop/ikebukuro/",
+      "https://www.animate.co.jp/shop/ikebukuro/floor/"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "high"
+  },
+  {
+    "id": "steiff-shibuya",
+    "name_ja": "シュタイフ渋谷",
+    "name_en": "Steiff Shibuya (Steiff Boutique)",
+    "category": "plush_brand",
+    "address_ja": "東京都渋谷区渋谷2-22-16 渋谷TRビル B1F",
+    "area": "渋谷",
+    "lat": 35.658699,
+    "lng": 139.703659,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI address geocode (国土地理院 住所検索) of the published address",
+    "nearest_stations": [
+      "渋谷駅(JR・東京メトロ・東急・京王)"
+    ],
+    "hours": null,
+    "closed_days": "未確認(公式リストに営業時間記載なし・来店前に電話確認推奨 03-3404-1880)",
+    "brands_characters": [
+      "シュタイフ",
+      "テディベア"
+    ],
+    "plush_notes": "シュタイフ公式の『Steiff Boutique』分類(都内唯一)。ベビー・子供服も扱う。日本限定品の取扱は時期による。",
+    "official_url": "https://www.steiff.co.jp/shop/",
+    "sources": [
+      "https://www.steiff.co.jp/shop/"
+    ],
+    "verified_at": "2026-12",
+    "status": "open",
+    "confidence": "medium"
+  },
+  {
+    "id": "dear-bear-meguro",
+    "name_ja": "Dear Bear 目黒店",
+    "name_en": "Dear Bear Meguro",
+    "category": "plush_brand",
+    "address_ja": "東京都品川区上大崎2-13-29",
+    "area": "目黒",
+    "lat": 35.634457,
+    "lng": 139.718521,
+    "coords_confidence": "geocoded_address",
+    "coords_source": "GSI address geocode (国土地理院 住所検索) of the published address",
+    "nearest_stations": [
+      "目黒駅(JR山手線・東京メトロ南北線・都営三田線・東急目黒線)"
+    ],
+    "hours": null,
+    "closed_days": "未確認",
+    "brands_characters": [
+      "シュタイフ",
+      "テディベア"
+    ],
+    "plush_notes": "シュタイフ公式サイトの『Steiff Corner』(小規模取扱店)リストに掲載。店舗自体の業態・営業時間はWeb上で確認できず。",
+    "official_url": "https://www.steiff.co.jp/shop/",
+    "sources": [
+      "https://www.steiff.co.jp/shop/"
+    ],
+    "verified_at": "2026-12",
+    "status": "unknown",
+    "confidence": "low"
+  }
+]
